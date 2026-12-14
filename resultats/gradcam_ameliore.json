@@ -1,0 +1,9 @@
+{
+  "modele": "modeles/ameliore.pt",
+  "images_par_classe": 200,
+  "part_de_chaleur_au_centre": {
+    "ferme": 0.2906971573829651,
+    "ouvert": 0.46847549080848694
+  },
+  "note": "le rectangle central couvre 0.25 de la surface : 0.25 = chaleur répartie au hasard"
+}

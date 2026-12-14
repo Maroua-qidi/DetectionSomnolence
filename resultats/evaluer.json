@@ -1,0 +1,114 @@
+{
+  "article": {
+    "global": {
+      "images": 3475,
+      "exactitude": 0.9375539568345324,
+      "precision_equilibree": 0.9363968022284892,
+      "rappel_ferme": 0.93327239488117,
+      "rappel_ouvert": 0.9395212095758085,
+      "aire_roc": 0.9727807820443225,
+      "seuil": 0.5
+    },
+    "par_personne": {
+      "s01": {
+        "images": 3475,
+        "exactitude": 0.9375539568345324,
+        "precision_equilibree": 0.9363968022284892,
+        "rappel_ferme": 0.93327239488117,
+        "rappel_ouvert": 0.9395212095758085,
+        "aire_roc": 0.9727807820443225,
+        "seuil": 0.5
+      }
+    },
+    "par_condition": {
+      "faible": {
+        "images": 1191,
+        "exactitude": 0.9521410579345088,
+        "precision_equilibree": 0.948016115033661,
+        "rappel_ferme": 0.9269311064718163,
+        "rappel_ouvert": 0.9691011235955056,
+        "aire_roc": 0.9788109005184021,
+        "seuil": 0.5
+      },
+      "lunettes": {
+        "images": 1177,
+        "exactitude": 0.8734069668649108,
+        "precision_equilibree": 0.8808412302576891,
+        "rappel_ferme": 0.9013333333333333,
+        "rappel_ouvert": 0.8603491271820449,
+        "aire_roc": 0.9531255195344971,
+        "seuil": 0.5
+      },
+      "normale": {
+        "images": 1107,
+        "exactitude": 0.990063233965673,
+        "precision_equilibree": 0.9921496539792387,
+        "rappel_ferme": 0.9958333333333333,
+        "rappel_ouvert": 0.9884659746251442,
+        "aire_roc": 0.9989090734332949,
+        "seuil": 0.5
+      }
+    }
+  },
+  "ameliore": {
+    "global": {
+      "images": 3475,
+      "exactitude": 0.9329496402877698,
+      "precision_equilibree": 0.9330368694271453,
+      "rappel_ferme": 0.93327239488117,
+      "rappel_ouvert": 0.9328013439731205,
+      "aire_roc": 0.9609789796891448,
+      "seuil": 0.64
+    },
+    "par_personne": {
+      "s01": {
+        "images": 3475,
+        "exactitude": 0.9329496402877698,
+        "precision_equilibree": 0.9330368694271453,
+        "rappel_ferme": 0.93327239488117,
+        "rappel_ouvert": 0.9328013439731205,
+        "aire_roc": 0.9609789796891448,
+        "seuil": 0.64
+      }
+    },
+    "par_condition": {
+      "faible": {
+        "images": 1191,
+        "exactitude": 0.947103274559194,
+        "precision_equilibree": 0.9424362553071708,
+        "rappel_ferme": 0.918580375782881,
+        "rappel_ouvert": 0.9662921348314607,
+        "aire_roc": 0.9770237620510895,
+        "seuil": 0.64
+      },
+      "lunettes": {
+        "images": 1177,
+        "exactitude": 0.8657604078164826,
+        "precision_equilibree": 0.8773599334995843,
+        "rappel_ferme": 0.9093333333333333,
+        "rappel_ouvert": 0.8453865336658354,
+        "aire_roc": 0.92228927680798,
+        "seuil": 0.64
+      },
+      "normale": {
+        "images": 1107,
+        "exactitude": 0.989159891598916,
+        "precision_equilibree": 0.9930795847750865,
+        "rappel_ferme": 1.0,
+        "rappel_ouvert": 0.986159169550173,
+        "aire_roc": 0.9980031718569781,
+        "seuil": 0.64
+      }
+    }
+  },
+  "conditions": {
+    "date": "2026-12-10T14:26:51+01:00",
+    "machine": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processeur": "x86_64",
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.3",
+    "appareil": "cpu",
+    "duree_minutes": 0.0
+  }
+}

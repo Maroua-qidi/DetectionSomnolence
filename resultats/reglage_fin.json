@@ -1,0 +1,73 @@
+{
+  "groupe_teste": "condition",
+  "par_groupe_teste": {
+    "faible": {
+      "avant": {
+        "images": 1191,
+        "exactitude": 0.947103274559194,
+        "precision_equilibree": 0.9424362553071708,
+        "rappel_ferme": 0.918580375782881,
+        "rappel_ouvert": 0.9662921348314607,
+        "aire_roc": 0.9770237620510895,
+        "seuil": 0.64
+      },
+      "apres": {
+        "images": 1191,
+        "exactitude": 0.926112510495382,
+        "precision_equilibree": 0.9159986277591423,
+        "rappel_ferme": 0.8643006263048016,
+        "rappel_ouvert": 0.9676966292134831,
+        "aire_roc": 0.981565644718632,
+        "seuil": 0.18
+      }
+    },
+    "normale": {
+      "avant": {
+        "images": 1107,
+        "exactitude": 0.989159891598916,
+        "precision_equilibree": 0.9930795847750865,
+        "rappel_ferme": 1.0,
+        "rappel_ouvert": 0.986159169550173,
+        "aire_roc": 0.9980031718569781,
+        "seuil": 0.64
+      },
+      "apres": {
+        "images": 1107,
+        "exactitude": 0.991869918699187,
+        "precision_equilibree": 0.9948096885813149,
+        "rappel_ferme": 1.0,
+        "rappel_ouvert": 0.9896193771626297,
+        "aire_roc": 0.9998317954632834,
+        "seuil": 0.5
+      }
+    }
+  },
+  "mrl_pli0_avant": {
+    "images": 16975,
+    "exactitude": 0.9707216494845361,
+    "precision_equilibree": 0.9705130065082915,
+    "rappel_ferme": 0.9710729613733906,
+    "rappel_ouvert": 0.9699530516431925,
+    "aire_roc": 0.9962039855729513,
+    "seuil": 0.64
+  },
+  "mrl_pli0_apres": {
+    "images": 16975,
+    "exactitude": 0.9673637702503682,
+    "precision_equilibree": 0.9582278506518367,
+    "rappel_ferme": 0.9827467811158799,
+    "rappel_ouvert": 0.9337089201877934,
+    "aire_roc": 0.9936348344717806,
+    "seuil": 0.08
+  },
+  "conditions": {
+    "date": "2026-12-08T11:32:35+01:00",
+    "machine": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+    "processeur": "x86_64",
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.3",
+    "appareil": "cpu",
+    "duree_minutes": 0.7
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "s01_faible_20261210_140940.mp4": {
+    "images": 6935,
+    "images_gardees": 6749,
+    "CNN": {
+      "images": 6749,
+      "exactitude": 0.9109497703363462,
+      "precision_equilibree": 0.9320624363128507,
+      "rappel_ferme": 0.9668924003009782,
+      "rappel_ouvert": 0.8972324723247233,
+      "aire_roc": 0.9909601731457495,
+      "seuil": 0.64,
+      "vraies_fermetures": 63,
+      "fermetures_predites": 68,
+      "rappel_fermetures": 0.9365079365079365,
+      "precision_fermetures": 0.8529411764705882,
+      "erreur_perclos": 0.09536950886353097
+    },
+    "EAR fixe": {
+      "images": 6749,
+      "exactitude": 0.8170099273966513,
+      "precision_equilibree": 0.8653401692030465,
+      "rappel_ferme": 0.945071482317532,
+      "rappel_ouvert": 0.7856088560885609,
+      "aire_roc": 0.9020047395733551,
+      "seuil": 0.2,
+      "vraies_fermetures": 63,
+      "fermetures_predites": 117,
+      "rappel_fermetures": 0.8571428571428571,
+      "precision_fermetures": 0.6324786324786325,
+      "erreur_perclos": 0.18294370038306604
+    },
+    "EAR calibre": {
+      "images": 6749,
+      "exactitude": 0.7933027115128167,
+      "precision_equilibree": 0.8551235704230631,
+      "rappel_ferme": 0.9571106094808126,
+      "rappel_ouvert": 0.7531365313653137,
+      "aire_roc": 0.9020047395733551,
+      "seuil": 0.22167249396443367,
+      "vraies_fermetures": 63,
+      "fermetures_predites": 100,
+      "rappel_fermetures": 0.9047619047619048,
+      "precision_fermetures": 0.7,
+      "erreur_perclos": 0.21265041567073786
+    }
+  },
+  "s01_lunettes_20261210_141812.mp4": {
+    "images": 6942,
+    "images_gardees": 6776,
+    "CNN": {
+      "images": 6776,
+      "exactitude": 0.8943329397874853,
+      "precision_equilibree": 0.9298079147984029,
+      "rappel_ferme": 0.9975201487910725,
+      "rappel_ouvert": 0.8620956808057331,
+      "aire_roc": 0.9860821773122433,
+      "seuil": 0.64,
+      "vraies_fermetures": 52,
+      "fermetures_predites": 74,
+      "rappel_fermetures": 1.0,
+      "precision_fermetures": 0.6756756756756757,
+      "erreur_perclos": 0.12228357824040219
+    },
+    "EAR fixe": {
+      "images": 6776,
+      "exactitude": 0.7582644628099173,
+      "precision_equilibree": 0.701552452659542,
+      "rappel_ferme": 0.5933044017358958,
+      "rappel_ouvert": 0.8098005035831881,
+      "aire_roc": 0.7310098116948544,
+      "seuil": 0.2,
+      "vraies_fermetures": 52,
+      "fermetures_predites": 425,
+      "rappel_fermetures": 0.9038461538461539,
+      "precision_fermetures": 0.5552941176470588,
+      "erreur_perclos": 0.20569683955733611
+    },
+    "EAR calibre": {
+      "images": 6776,
+      "exactitude": 0.7305194805194806,
+      "precision_equilibree": 0.7010364774201094,
+      "rappel_ferme": 0.6447613143211407,
+      "rappel_ouvert": 0.7573116405190781,
+      "aire_roc": 0.7310098116948544,
+      "seuil": 0.22312136739492416,
+      "vraies_fermetures": 52,
+      "fermetures_predites": 485,
+      "rappel_fermetures": 0.9038461538461539,
+      "precision_fermetures": 0.4845360824742268,
+      "erreur_perclos": 0.2080985703739743
+    }
+  },
+  "s01_normale_20261210_140318.mp4": {
+    "images": 6943,
+    "images_gardees": 6868,
+    "CNN": {
+      "images": 6868,
+      "exactitude": 0.9241409435061153,
+      "precision_equilibree": 0.9527079609629687,
+      "rappel_ferme": 0.9944700460829493,
+      "rappel_ouvert": 0.910945875842988,
+      "aire_roc": 0.9956702905624383,
+      "seuil": 0.64,
+      "vraies_fermetures": 58,
+      "fermetures_predites": 62,
+      "rappel_fermetures": 0.9827586206896551,
+      "precision_fermetures": 0.9032258064516129,
+      "erreur_perclos": 0.08389742802406237
+    },
+    "EAR fixe": {
+      "images": 6868,
+      "exactitude": 0.836051252184042,
+      "precision_equilibree": 0.8768142123226268,
+      "rappel_ferme": 0.936405529953917,
+      "rappel_ouvert": 0.8172228946913367,
+      "aire_roc": 0.9274713505579281,
+      "seuil": 0.2,
+      "vraies_fermetures": 58,
+      "fermetures_predites": 109,
+      "rappel_fermetures": 0.9482758620689655,
+      "precision_fermetures": 0.7981651376146789,
+      "erreur_perclos": 0.16672611895858364
+    },
+    "EAR calibre": {
+      "images": 6868,
+      "exactitude": 0.8156668608037274,
+      "precision_equilibree": 0.8673303525110545,
+      "rappel_ferme": 0.9428571428571428,
+      "rappel_ouvert": 0.7918035621649663,
+      "aire_roc": 0.9274713505579281,
+      "seuil": 0.23229545541107655,
+      "vraies_fermetures": 58,
+      "fermetures_predites": 95,
+      "rappel_fermetures": 1.0,
+      "precision_fermetures": 0.9052631578947369,
+      "erreur_perclos": 0.17824909657056012
+    }
+  },
+  "toutes_les_videos": {
+    "CNN": {
+      "images": 20393,
+      "exactitude": 0.9098710341783945,
+      "precision_equilibree": 0.9387920185940308,
+      "rappel_ferme": 0.9865905140302955,
+      "rappel_ouvert": 0.8909935231577661,
+      "aire_roc": 0.9903510357391165,
+      "seuil": null,
+      "erreur_perclos_moyenne": 0.10051683837599851
+    },
+    "EAR fixe": {
+      "images": 20393,
+      "exactitude": 0.803903300152013,
+      "precision_equilibree": 0.8031245906093784,
+      "rappel_ferme": 0.801837596225478,
+      "rappel_ouvert": 0.8044115849932787,
+      "aire_roc": 0.8488084872303203,
+      "seuil": null,
+      "erreur_perclos_moyenne": 0.18512221963299527
+    },
+    "EAR calibre": {
+      "images": 20393,
+      "exactitude": 0.779973520325602,
+      "precision_equilibree": 0.7981383740528653,
+      "rappel_ferme": 0.8281599205363794,
+      "rappel_ouvert": 0.7681168275693511,
+      "aire_roc": 0.8488084872303203,
+      "seuil": null,
+      "erreur_perclos_moyenne": 0.1996660275384241
+    }
+  },
+  "modele": "modeles/ameliore.pt",
+  "conditions": {
+    "date": "2026-12-13T20:01:55+01:00",
+    "machine": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "processeur": "arm",
+    "python": "3.13.18",
+    "torch": "2.15.0",
+    "numpy": "2.5.5"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "validation_croisee": {
+    "global": {
+      "images": 84898,
+      "exactitude": 0.9635680463615162,
+      "precision_equilibree": 0.9634544663349858,
+      "rappel_ferme": 0.9538692604777571,
+      "rappel_ouvert": 0.9730396721922145,
+      "aire_roc": 0.9935023255427334,
+      "seuil": null
+    },
+    "intervalle_95": {
+      "precision_equilibree": [
+        0.948653305677891,
+        0.9756218841933862
+      ],
+      "rappel_ferme": [
+        0.9272012720234416,
+        0.9739641406422423
+      ]
+    },
+    "par_tour": [
+      {
+        "pli_test": 0,
+        "seuil": 0.62,
+        "epoques": 14,
+        "mesures": {
+          "images": 16975,
+          "exactitude": 0.9482179675994109,
+          "precision_equilibree": 0.9584003304519535,
+          "rappel_ferme": 0.9310729613733906,
+          "rappel_ouvert": 0.9857276995305164,
+          "aire_roc": 0.9932577323742167,
+          "seuil": 0.62
+        }
+      },
+      {
+        "pli_test": 1,
+        "seuil": 0.5800000000000001,
+        "epoques": 10,
+        "mesures": {
+          "images": 16973,
+          "exactitude": 0.9836799622930537,
+          "precision_equilibree": 0.9837030856245139,
+          "rappel_ferme": 0.984667391041893,
+          "rappel_ouvert": 0.9827387802071347,
+          "aire_roc": 0.9987337882143011,
+          "seuil": 0.5800000000000001
+        }
+      },
+      {
+        "pli_test": 2,
+        "seuil": 0.5,
+        "epoques": 9,
+        "mesures": {
+          "images": 16886,
+          "exactitude": 0.953867108847566,
+          "precision_equilibree": 0.9529987760703902,
+          "rappel_ferme": 0.9625447834111388,
+          "rappel_ouvert": 0.9434527687296417,
+          "aire_roc": 0.9873358330589718,
+          "seuil": 0.5
+        }
+      },
+      {
+        "pli_test": 3,
+        "seuil": 0.64,
+        "epoques": 14,
+        "mesures": {
+          "images": 17167,
+          "exactitude": 0.9519426807246462,
+          "precision_equilibree": 0.9496070891498622,
+          "rappel_ferme": 0.9241821680564465,
+          "rappel_ouvert": 0.9750320102432779,
+          "aire_roc": 0.9911660899758181,
+          "seuil": 0.64
+        }
+      },
+      {
+        "pli_test": 4,
+        "seuil": 0.54,
+        "epoques": 15,
+        "mesures": {
+          "images": 16897,
+          "exactitude": 0.9802923595904598,
+          "precision_equilibree": 0.9820078803048314,
+          "rappel_ferme": 0.9862192929898143,
+          "rappel_ouvert": 0.9777964676198486,
+          "aire_roc": 0.9978703154523952,
+          "seuil": 0.54
+        }
+      }
+    ],
+    "par_lunettes": {
+      "sans lunettes": {
+        "images": 60897,
+        "exactitude": 0.9726423304924708,
+        "precision_equilibree": 0.9711393322103703,
+        "rappel_ferme": 0.9546209986270684,
+        "rappel_ouvert": 0.9876576657936723,
+        "aire_roc": 0.9960242555659822,
+        "seuil": null
+      },
+      "avec lunettes": {
+        "images": 24001,
+        "exactitude": 0.9405441439940002,
+        "precision_equilibree": 0.937779521321326,
+        "rappel_ferme": 0.9524109896271377,
+        "rappel_ouvert": 0.9231480530155143,
+        "aire_roc": 0.9836995048420815,
+        "seuil": null
+      }
+    },
+    "par_reflets": {
+      "sans reflet": {
+        "images": 66227,
+        "exactitude": 0.9670225134763767,
+        "precision_equilibree": 0.968226666392052,
+        "rappel_ferme": 0.9548753462603878,
+        "rappel_ouvert": 0.9815779865237163,
+        "aire_roc": 0.9948174082441579,
+        "seuil": null
+      },
+      "reflets faibles": {
+        "images": 5962,
+        "exactitude": 0.9781952364978195,
+        "precision_equilibree": 0.975450014060443,
+        "rappel_ferme": 0.9684734513274337,
+        "rappel_ouvert": 0.9824265767934521,
+        "aire_roc": 0.9958579612996962,
+        "seuil": null
+      },
+      "reflets forts": {
+        "images": 12709,
+        "exactitude": 0.9387048548272877,
+        "precision_equilibree": 0.9386062626476224,
+        "rappel_ferme": 0.9383358098068351,
+        "rappel_ouvert": 0.9388767154884097,
+        "aire_roc": 0.9841433723645664,
+        "seuil": null
+      }
+    },
+    "par_eclairage": {
+      "mauvais eclairage": {
+        "images": 53630,
+        "exactitude": 0.9644228976319225,
+        "precision_equilibree": 0.9647057872166538,
+        "rappel_ferme": 0.9622572125831578,
+        "rappel_ouvert": 0.9671543618501497,
+        "aire_roc": 0.99370297656263,
+        "seuil": null
+      },
+      "bon eclairage": {
+        "images": 31268,
+        "exactitude": 0.9621018293462965,
+        "precision_equilibree": 0.9566569349590592,
+        "rappel_ferme": 0.933017535111776,
+        "rappel_ouvert": 0.9802963348063426,
+        "aire_roc": 0.9928742271896726,
+        "seuil": null
+      }
+    }
+  },
+  "modele_final": {
+    "seuil": 0.64,
+    "epoques": 16
+  },
+  "mes_yeux": {
+    "global": {
+      "images": 1158,
+      "exactitude": 0.9948186528497409,
+      "precision_equilibree": 0.9957142857142858,
+      "rappel_ferme": 1.0,
+      "rappel_ouvert": 0.9914285714285714,
+      "aire_roc": 0.999142233312539,
+      "seuil": 0.64
+    },
+    "par_personne": {
+      "s01": {
+        "images": 1054,
+        "exactitude": 0.9943074003795066,
+        "precision_equilibree": 0.9953560371517027,
+        "rappel_ferme": 1.0,
+        "rappel_ouvert": 0.9907120743034056,
+        "aire_roc": 0.9993967401201966,
+        "seuil": 0.64
+      },
+      "s02": {
+        "images": 104,
+        "exactitude": 1.0,
+        "precision_equilibree": 1.0,
+        "rappel_ferme": 1.0,
+        "rappel_ouvert": 1.0,
+        "aire_roc": 1.0,
+        "seuil": 0.64
+      }
+    }
+  },
+  "conditions": {
+    "date": "2026-12-01T16:11:37+01:00",
+    "machine": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "processeur": "x86_64",
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.3",
+    "appareil": "cpu",
+    "duree_minutes": 47.1
+  }
+}

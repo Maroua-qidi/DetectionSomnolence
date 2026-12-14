@@ -1,0 +1,9 @@
+{
+  "modele": "modeles/article.pt",
+  "images_par_classe": 200,
+  "part_de_chaleur_au_centre": {
+    "ferme": 0.44212591648101807,
+    "ouvert": 0.3055683374404907
+  },
+  "note": "le rectangle central couvre 0.25 de la surface : 0.25 = chaleur répartie au hasard"
+}

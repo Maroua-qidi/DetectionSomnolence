@@ -1,0 +1,209 @@
+{
+  "validation_croisee": {
+    "global": {
+      "images": 84898,
+      "exactitude": 0.9492331974840397,
+      "precision_equilibree": 0.9492442153739123,
+      "rappel_ferme": 0.9501740332808849,
+      "rappel_ouvert": 0.9483143974669398,
+      "aire_roc": 0.9863951264242862,
+      "seuil": null
+    },
+    "intervalle_95": {
+      "precision_equilibree": [
+        0.9327517152680411,
+        0.9612081607066172
+      ],
+      "rappel_ferme": [
+        0.9243935418476619,
+        0.968388052503726
+      ]
+    },
+    "par_tour": [
+      {
+        "pli_test": 0,
+        "seuil": 0.5,
+        "epoques": 15,
+        "mesures": {
+          "images": 16975,
+          "exactitude": 0.9551104565537555,
+          "precision_equilibree": 0.9524614640633501,
+          "rappel_ferme": 0.9595708154506438,
+          "rappel_ouvert": 0.9453521126760563,
+          "aire_roc": 0.9900005158274396,
+          "seuil": 0.5
+        }
+      },
+      {
+        "pli_test": 1,
+        "seuil": 0.5,
+        "epoques": 17,
+        "mesures": {
+          "images": 16973,
+          "exactitude": 0.9728981323278147,
+          "precision_equilibree": 0.9731624327393151,
+          "rappel_ferme": 0.9841844742243149,
+          "rappel_ouvert": 0.9621403912543153,
+          "aire_roc": 0.99602414695231,
+          "seuil": 0.5
+        }
+      },
+      {
+        "pli_test": 2,
+        "seuil": 0.5,
+        "epoques": 6,
+        "mesures": {
+          "images": 16886,
+          "exactitude": 0.9127679734691461,
+          "precision_equilibree": 0.9144356078997742,
+          "rappel_ferme": 0.8961024861578547,
+          "rappel_ouvert": 0.9327687296416938,
+          "aire_roc": 0.9729348530665608,
+          "seuil": 0.5
+        }
+      },
+      {
+        "pli_test": 3,
+        "seuil": 0.5,
+        "epoques": 21,
+        "mesures": {
+          "images": 17167,
+          "exactitude": 0.9442535096405895,
+          "precision_equilibree": 0.9445831783125913,
+          "rappel_ferme": 0.9481719050673508,
+          "rappel_ouvert": 0.9409944515578318,
+          "aire_roc": 0.9884847649858175,
+          "seuil": 0.5
+        }
+      },
+      {
+        "pli_test": 4,
+        "seuil": 0.5,
+        "epoques": 7,
+        "mesures": {
+          "images": 16897,
+          "exactitude": 0.9610581760075753,
+          "precision_equilibree": 0.9649880663286705,
+          "rappel_ferme": 0.9746355102856001,
+          "rappel_ouvert": 0.955340622371741,
+          "aire_roc": 0.9811766974511545,
+          "seuil": 0.5
+        }
+      }
+    ],
+    "par_lunettes": {
+      "sans lunettes": {
+        "images": 60897,
+        "exactitude": 0.9663694434865429,
+        "precision_equilibree": 0.9662604433836718,
+        "rappel_ferme": 0.9650625045162222,
+        "rappel_ouvert": 0.9674583822511214,
+        "aire_roc": 0.9925995209743276,
+        "seuil": null
+      },
+      "avec lunettes": {
+        "images": 24001,
+        "exactitude": 0.9057539269197117,
+        "precision_equilibree": 0.9021339234718656,
+        "rappel_ferme": 0.9212924025791982,
+        "rappel_ouvert": 0.882975444364533,
+        "aire_roc": 0.9616524197186264,
+        "seuil": null
+      }
+    },
+    "par_reflets": {
+      "sans reflet": {
+        "images": 66227,
+        "exactitude": 0.9566189016564242,
+        "precision_equilibree": 0.9565775534539976,
+        "rappel_ferme": 0.9570360110803324,
+        "rappel_ouvert": 0.9561190958276629,
+        "aire_roc": 0.9893129909790015,
+        "seuil": null
+      },
+      "reflets faibles": {
+        "images": 5962,
+        "exactitude": 0.9521972492452198,
+        "precision_equilibree": 0.9422683009446061,
+        "rappel_ferme": 0.9170353982300885,
+        "rappel_ouvert": 0.9675012036591237,
+        "aire_roc": 0.9821653401561987,
+        "seuil": null
+      },
+      "reflets forts": {
+        "images": 12709,
+        "exactitude": 0.9093555747895192,
+        "precision_equilibree": 0.9078353582381287,
+        "rappel_ferme": 0.9036651807825656,
+        "rappel_ouvert": 0.9120055356936916,
+        "aire_roc": 0.9637769125495544,
+        "seuil": null
+      }
+    },
+    "par_eclairage": {
+      "mauvais eclairage": {
+        "images": 53630,
+        "exactitude": 0.9453291068431848,
+        "precision_equilibree": 0.9445895028091198,
+        "rappel_ferme": 0.950991207836058,
+        "rappel_ouvert": 0.9381877977821815,
+        "aire_roc": 0.9856722434089935,
+        "seuil": null
+      },
+      "bon eclairage": {
+        "images": 31268,
+        "exactitude": 0.9559293846744276,
+        "precision_equilibree": 0.954471615845611,
+        "rappel_ferme": 0.9481426078284717,
+        "rappel_ouvert": 0.9608006238627502,
+        "aire_roc": 0.9865997654703615,
+        "seuil": null
+      }
+    }
+  },
+  "modele_final": {
+    "seuil": 0.5,
+    "epoques": 13
+  },
+  "mes_yeux": {
+    "global": {
+      "images": 1158,
+      "exactitude": 0.9697754749568221,
+      "precision_equilibree": 0.9636774797255147,
+      "rappel_ferme": 0.9344978165938864,
+      "rappel_ouvert": 0.9928571428571429,
+      "aire_roc": 0.9969463505926388,
+      "seuil": 0.5
+    },
+    "par_personne": {
+      "s01": {
+        "images": 1054,
+        "exactitude": 0.9895635673624289,
+        "precision_equilibree": 0.9887770897832817,
+        "rappel_ferme": 0.9852941176470589,
+        "rappel_ouvert": 0.9922600619195047,
+        "aire_roc": 0.998873156073575,
+        "seuil": 0.5
+      },
+      "s02": {
+        "images": 104,
+        "exactitude": 0.7692307692307693,
+        "precision_equilibree": 0.76,
+        "rappel_ferme": 0.52,
+        "rappel_ouvert": 1.0,
+        "aire_roc": 0.987037037037037,
+        "seuil": 0.5
+      }
+    }
+  },
+  "conditions": {
+    "date": "2026-12-01T14:57:24+01:00",
+    "machine": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "processeur": "x86_64",
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.3",
+    "appareil": "cpu",
+    "duree_minutes": 38.7
+  }
+}
