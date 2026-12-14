@@ -1,0 +1,21 @@
+# Bibliothèques du projet, pour le Mac (puce Apple, macOS 14 ou plus).
+# Dlib vient de conda forge (sur PyPI il faudrait le compiler).
+# OpenCV reste en version 4 : la version 5 n'a plus le détecteur de visage de Haar.
+# Calcul matriciel avec Accelerate d'Apple et non OpenBLAS : OpenBLAS charge sa propre copie d'OpenMP,
+# PyTorch en apporte une autre, et deux copies d'OpenMP font planter Python au démarrage.
+name: somnolence
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - pip
+  - numpy>=2.2,<2.6
+  - libblas=*=*accelerate
+  - dlib=20.0.1
+  - pip:
+      - torch==2.15.0
+      - opencv-contrib-python==4.14.0.94
+      - pyyaml==6.0.3
+      - matplotlib==3.11.2
+      - pytest==9.2.0

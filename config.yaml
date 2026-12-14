@@ -1,0 +1,168 @@
+# Tous les réglages du projet sont dans ce fichier.
+# Les fichiers Python lisent leurs valeurs ici : on ne change rien dans le code.
+# Les chemins sont écrits par rapport au dossier du projet.
+
+graine: 42                       # pour avoir les mêmes résultats à chaque lancement
+
+chemins:
+  mrl: donnees/brut/mrl               # MRL Eye Dataset : un dossier par personne (s0001 à s0037)
+  mes_yeux: donnees/brut/mes_yeux     # nos images d'yeux, un dossier "open" et un dossier "closed"
+  donnees: donnees                    # imagettes 40x28 prêtes pour le CNN
+  modeles: modeles                    # poids des CNN entraînés et modèle des 68 points
+  resultats: resultats                # mesures (fichiers json et tableaux)
+  videos: videos                      # séances filmées et leurs annotations
+  figures: docs/figures               # figures du rapport faites avec nos images (figures.py)
+
+image:                           # entrée du CNN : imagette en gris
+  largeur: 40
+  hauteur: 28
+
+donnees:
+  nb_plis: 5                     # validation croisée : les personnes sont réparties en 5 groupes
+  # Noms des conditions du MRL, lus dans le nom de chaque image.
+  lunettes: {0: sans lunettes, 1: avec lunettes}
+  reflets: {0: sans reflet, 1: reflets faibles, 2: reflets forts}
+  eclairage: {0: mauvais eclairage, 1: bon eclairage}
+
+entrainement:
+  appareil: auto                 # auto choisit mps sur le Mac, cuda sur une carte Nvidia, sinon cpu
+  taille_lot: 128
+  max_epoques: 30
+  patience: 5                    # on arrête après 5 époques sans progrès sur la validation
+  taux_apprentissage: 0.001
+  seuil_ferme: 0.5               # au dessus de cette probabilité, l'oeil est déclaré fermé
+  essai_images: 3000             # mode essai : petit entraînement pour vérifier que tout marche
+
+# Chaque expérience est une façon d'entraîner le CNN.
+experiences:
+  article:                       # CNN de référence : architecture de Zhang et al. (2017)
+    modele: article
+    normalisation: simple        # pixels divisés par 255
+    augmentation: false
+  ameliore:                      # nos améliorations
+    modele: ameliore             # même CNN, avec normalisation des couches
+    normalisation: par_imagette  # chaque imagette est centrée et mise à l'échelle : moins sensible à la lumière
+    augmentation: true
+    seuil_regle: true            # le seuil est choisi sur la validation au lieu de 0.5
+
+modeles:
+  dropout: 0.5                   # taux non précisé par Zhang et al. (2017) : notre choix
+
+augmentation:                    # petites modifications aléatoires des imagettes pendant l'entraînement
+  miroir: 0.5                    # oeil gauche et oeil droit se ressemblent en miroir
+  rotation_degres: 10
+  decalage_pixels: 2
+  luminosite: 0.2
+  contraste: 0.2
+  bruit: 0.02
+
+reglage_fin:                     # on continue l'entraînement avec nos propres images
+  epoques: 10
+  taux_apprentissage: 0.0001     # plus petit : on ajuste sans tout oublier
+  part_pour_seuil: 0.2           # 20 % de nos images ne sont pas apprises : elles servent à choisir le seuil
+
+mesures:
+  tirages_bootstrap: 1000        # pour les intervalles de confiance, on retire les personnes au hasard
+  niveau_confiance: 0.95
+
+vision:
+  modele_dlib: shape_predictor_68_face_landmarks.dat
+  url_dlib: https://raw.githubusercontent.com/davisking/dlib-models/master/shape_predictor_68_face_landmarks.dat.bz2
+  sha256_dlib: fbdc2cb80eb9aa7a758672cbfdda32ba6300efe9b6e6c7a299ff7e736b11b92f
+  largeur_detection: 320         # l'image est réduite à cette largeur pour chercher le visage (plus rapide)
+  haar_facteur: 1.1
+  haar_voisins: 5
+  taille_min_visage: 0.2         # en part de la hauteur de l'image réduite
+  points_oeil_droit: [36, 37, 38, 39, 40, 41]   # numéros des 6 points de chaque oeil parmi les 68
+  points_oeil_gauche: [42, 43, 44, 45, 46, 47]
+  facteur_largeur: 1.6           # cadre de l'oeil = 1.6 fois la distance entre ses deux coins
+
+somnolence:
+  fenetre_secondes: 30           # le PERCLOS est calculé sur les 30 dernières secondes
+  perclos_haut: 0.25             # somnolent si PERCLOS > 0.25 (seuils de Zhang et al., 2017)
+  perclos_bande: [0.15, 0.20]    # ou si 0.15 < PERCLOS < 0.20
+  clignements_min_par_minute: 10 # avec moins de 10 clignements par minute
+  clignement_max_secondes: 0.5   # une fermeture plus longue n'est plus un clignement
+  part_min_connue: 0.5           # il faut voir les yeux sur au moins la moitié de la fenêtre
+  fermeture_longue_secondes: 2.0 # alarme si les yeux restent fermés 2 s : 5 fois le plus long clignement (0.4 s)
+  repetition_alarme_secondes: 3.0
+
+camera:
+  numero: 0
+  largeur: 1280
+  hauteur: 720
+  ips: 30                        # images par seconde demandées
+  images_ignorees: 30            # les premières images sont souvent noires sur macOS
+
+son:
+  frequence_echantillon: 22050
+  volume: 0.6
+  alarme: {frequence: 1760, duree: 0.6}
+  bip_fermer: {frequence: 880, duree: 0.15}    # bip aigu : fermez les yeux
+  bip_ouvrir: {frequence: 523, duree: 0.15}    # bip grave : ouvrez les yeux
+
+annotation:                      # annoter.py : pages de petites images des yeux
+  touches: {suivante: " ", precedente: a, exclu: x, quitter: w}
+  colonnes: 7                    # petites images par ligne
+  lignes: 9                      # lignes par page : 63 images, environ 2 secondes de vidéo
+  largeur_vignette: 165          # largeur en pixels d'une petite image (les deux yeux)
+  marge: 0.15                    # zone montrée : 15 % de plus que le cadre des deux yeux
+
+cartes:                          # figure des cartes de filtres (cartes.py)
+  condition: normale             # les yeux sont pris dans nos photos de cette condition
+  grille: {cote: 4, largeur: 150, trait: 6}   # grille de cartes.py : 4 x 4 cases de 150 pixels, séparées par 6 pixels
+
+gradcam:                         # gradcam.py : où le CNN regarde pour décider
+  images_par_classe: 200         # yeux du MRL (pli 0) utilisés pour la mesure, pour chaque classe
+  exemples: 6                    # yeux montrés sur la figure, pour chaque classe
+  centre: 0.5                    # rectangle central : la moitié de la largeur et de la hauteur de l'imagette
+  dpi: 150
+
+figures:                         # figures du rapport (figures.py), faites avec nos images
+  condition: normale             # vidéo prise par défaut
+  phases: [ecran, route]         # on y cherche une image aux yeux bien ouverts, sans rien devant le visage
+  une_image_sur: 5               # pour aller plus vite, on regarde une image sur 5
+  marge_visage: 0.6              # cadrage autour du visage : 60 % de plus que son cadre
+  dpi: 200
+
+comparaison:
+  seuil_ear_fixe: 0.2            # seuil fixe le plus courant pour l'EAR
+  ratio_ear_calibre: 0.75        # seuil calibré : 75 % de l'EAR médian de la phase "ecran"
+  phase_calibration: ecran
+  graphique:                     # histogramme resultats/comparaison.png
+    couleurs: {CNN: "#a6004c", EAR fixe: "#7f7f7f", EAR calibre: "#c4c4c4"}
+    taille: [9, 4.2]             # largeur et hauteur, en pouces
+    axe: [50, 102]               # bornes de l'axe vertical, en %
+
+# Séance photo des yeux (collecter_yeux.py) : on alterne yeux ouverts et yeux fermés.
+# On garde une image sur 3 et on ignore la première seconde de chaque phase (le temps de fermer ou d'ouvrir).
+collecte:
+  une_image_sur: 3
+  preparation_secondes: 3        # annonce de chaque phase à l'écran avant qu'elle commence
+  marge_secondes: 1.0
+  ratio_ear_filtre: 0.75         # ouvert : EAR sous 75 % de la médiane = clignement, on jette ; fermé : au dessus, on jette
+  phases:
+    - {etat: ouvert, secondes: 15, texte: "Yeux ouverts : regardez l'ecran"}
+    - {etat: ferme, secondes: 10, texte: "Fermez les yeux jusqu'au bip grave"}
+    - {etat: ouvert, secondes: 15, texte: "Yeux ouverts : regardez juste au dessus de l'ecran"}
+    - {etat: ferme, secondes: 10, texte: "Fermez les yeux jusqu'au bip grave"}
+    - {etat: ouvert, secondes: 15, texte: "Yeux ouverts : regardez vers le bas"}
+    - {etat: ferme, secondes: 10, texte: "Fermez les yeux, tete un peu baissee"}
+    - {etat: ouvert, secondes: 15, texte: "Yeux ouverts : tournez un peu la tete a gauche et a droite"}
+    - {etat: ferme, secondes: 10, texte: "Fermez les yeux, tete un peu tournee"}
+
+# Séance filmée guidée, environ 4 minutes. Pas d'accents : la police d'OpenCV ne les affiche pas.
+# Pendant les phases avec bips : bip aigu, on ferme les yeux ; bip grave, on les rouvre.
+enregistrement:
+  conditions: [normale, faible, lunettes]
+  # Consigne affichée à l'écran pendant chaque phase (sans accents : l'affichage ne les gère pas).
+  phases:
+    - {nom: ecran, secondes: 20, texte: "Regardez l'ecran et clignez normalement"}
+    - {nom: route, secondes: 40, texte: "Regardez juste au dessus de l'ecran, comme la route"}
+    - {nom: fermetures_courtes, secondes: 30, bip_toutes: 5, bip_duree: 1, texte: "Bip aigu : fermez les yeux. Bip grave : ouvrez"}
+    - {nom: fermetures_longues, secondes: 32, bip_toutes: 8, bip_duree: 3, texte: "Bip aigu : fermez les yeux. Bip grave : ouvrez"}
+    - {nom: mi_clos, secondes: 20, texte: "Yeux a moitie fermes (pas completement), comme tres fatigue"}
+    - {nom: regard_bas, secondes: 20, texte: "Rouvrez les yeux et regardez vers le bas"}
+    - {nom: tete, secondes: 20, texte: "Yeux ouverts : tournez lentement la tete a gauche puis a droite"}
+    - {nom: clignements_lents, secondes: 30, texte: "Regardez l'ecran et clignez lentement et lourdement"}
+    - {nom: parole, secondes: 20, texte: "Comptez a voix haute et clignez normalement"}
