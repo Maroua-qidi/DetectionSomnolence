@@ -1,0 +1,16 @@
+{
+  "source": "webcam",
+  "modele": "modeles/ameliore.pt",
+  "images": 1280,
+  "ms_par_image_moyen": 7.65,
+  "images_par_seconde_traitement": 130.73,
+  "conditions": {
+    "date": "2026-12-10T10:41:59+01:00",
+    "machine": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "processeur": "arm",
+    "python": "3.13.18",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "appareil": "cpu"
+  }
+}
