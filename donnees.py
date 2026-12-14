@@ -22,7 +22,7 @@ from outils import chemin, fixer_hasard, lire_config, lire_json, sauver_json
 NOM_MRL = re.compile(r"s(\d{4})_(\d{5})_([01])_([01])_([01])_([012])_([01])_(\d{2})\.png$")
 
 # Nom d'une de nos images : personne, séance (date et heure), numéro, côté.
-# Exemple : s01_20261103004657_00067_right.png
+# Exemple : s01_AAAAMMJJhhmmss_00067_right.png (AAAAMMJJhhmmss : date et heure de la séance)
 NOM_MES_YEUX = re.compile(r"(s\d+)_(\d{14})_(\d{5})_(left|right)\.png$")
 
 

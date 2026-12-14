@@ -81,7 +81,7 @@ def dessiner_comparaison(resultats, sortie, reglages, dpi, ordre=()):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    condition = lambda v: v.split("_")[1] if v.count("_") >= 2 else v
+    condition = lambda v: (Path(v).stem.split("_") + [Path(v).stem])[1]   # nom : personne, condition, puis date ; on garde la condition
     rang = lambda v: (list(ordre).index(condition(v)) if condition(v) in ordre else len(ordre), v)
     videos = sorted((v for v in resultats if v.endswith((".mp4", ".avi"))), key=rang)
     groupes = [(condition(v), resultats[v]) for v in videos]

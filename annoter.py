@@ -1,6 +1,6 @@
 """Outil d'annotation : on dit, pour chaque image de la vidéo, si les yeux sont ouverts ou fermés (la vérité).
 
-Lancer :  python annoter.py videos/s01_normale_20261210_140318.mp4
+Lancer :  python annoter.py videos/ma_video.mp4
 
 L'écran montre une page de petites images des yeux, dans l'ordre de la vidéo : de gauche à droite,
 puis ligne par ligne. Cadre vert : ouvert. Cadre rouge : fermé. Cadre gris : exclu (yeux invisibles).
