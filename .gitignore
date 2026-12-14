@@ -1,0 +1,22 @@
+# Fichiers créés automatiquement
+__pycache__/
+.pytest_cache/
+.DS_Store
+.vscode/
+.echange/
+
+# Images d'yeux, vidéos et captures d'écran : lourdes et personnelles
+donnees/
+videos/
+docs/captures/
+docs/figures/
+
+# Modèle des 68 points de Dlib (environ 100 Mo), téléchargé par installer.sh
+modeles/shape_predictor_68_face_landmarks.dat
+
+# Sons fabriqués par le programme
+resultats/sons/
+
+# Fichiers faits avec mes propres images : personnels
+modeles/reglage_fin.pt
+resultats/cartes_*.png
